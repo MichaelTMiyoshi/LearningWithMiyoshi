@@ -12,6 +12,7 @@ Tristen | [SFML Game Engine](https://github.com/TristenYim/WilliamsGameEngine.CS
 Rachel | [Community Bible Searcher](https://github.com/krivanekr/Community-Bible-Searcher) | Bible Word and Verse search with community connections (AP CS Final Project)
 Karik | [Particle System](https://github.com/KarikFreiheit/Particle_System) | Particle System (AP CS Final Project)
 Joey | [Unity FPS](https://github.com/Joey574/First-FPS) | FPS Unity (AP CS Final Project)
+Ignacy | [ANSI ASCII](https://github.com/tomczyki/Ansi-Ascii/tree/main) | ANSI ASCII Animations - code and presentation
 
 ### Architectural & Engineering Projects
 Name | Project Link | Description
